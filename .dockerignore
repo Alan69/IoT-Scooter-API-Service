@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+dist
+.DS_Store
+coverage
+.vscode
+*.local
+*.env
+**/.cache
+**/*.swp
+**/*.swo
+

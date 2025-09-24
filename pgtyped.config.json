@@ -1,0 +1,13 @@
+{
+  "srcDir": "src",
+  "db": { "connectionStringEnv": "DATABASE_URL" },
+  "transforms": [
+    {
+      "mode": "sql",
+      "include": "**/*.sql",
+      "emitTemplate": "{dir}/{name}.queries.ts"
+    }
+  ]
+}
+
+
